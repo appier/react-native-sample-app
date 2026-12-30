@@ -1,5 +1,7 @@
 # react-native-sample-app
 
+> **This repository is no longer maintained.** It uses an old version of the Appier React Native SDK and CocoaPods. For current setup steps, see the [Appier documentation](https://docs.aiqua.appier.com/docs/versions-for-react-native-integration).
+
 This is a sample app of integrating [@appier/react-native-sdk](https://www.npmjs.com/package/@appier/react-native-sdk) with [react-native-firebase](https://rnfirebase.io/).
 Please read the official [document](https://docs.aiqua.appier.com/docs/versions-for-react-native-integration) before getting start.
 
